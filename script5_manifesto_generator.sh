@@ -1,7 +1,7 @@
 #!/bin/bash
 # =============================================================
 # Script 5: Open Source Manifesto Generator
-# Author: Avyagata Medda | Course: Open Source Software
+# Author: Manas Prajapati | Course: Open Source Software
 # Description: Interactively generates a personalised open-source
 #              philosophy statement from user responses and saves
 #              it to a .txt file.
@@ -29,7 +29,7 @@ read -p "2. In one word, what does 'freedom' mean to you? " FREEDOM
 read -p "3. Name one thing you would build and share freely: " BUILD
 
 # --- Variables for metadata ---
-DATE=$(date '+%d %B %Y')          # e.g. "28 March 2026"
+DATE=$(date '+%d %B %Y')          # e.g. "31 March 2026"
 AUTHOR=$(whoami)                   # Username of the person running the script
 OUTPUT="manifesto_${AUTHOR}.txt"  # Output filename derived from username
 

@@ -8,9 +8,9 @@
 
 | Field | Details |
 |-------|---------|
-| **Name** | Avyagata Medda |
-| **Registration Number** | 24BOE10038 |
-| **Date of Submission** | 28.03.2026 |
+| **Name** | Manas Prajapati |
+| **Registration Number** | 24BAS10061 |
+| **Date of Submission** | 31.03.2026 |
 | **Chosen Software** | Python |
 
 ---
@@ -24,7 +24,7 @@ This repository contains the capstone project for the Open Source Software cours
 ## Repository Structure
 
 ```
-OSS-Project-24BOE10038/
+OSS-Project-24BAS10061/
 │
 ├── README.md                           # This file - Project documentation
 │
@@ -282,7 +282,7 @@ Python is released under the PSF License, which is a permissive open-source lice
 
 All scripts in this repository are released for educational purposes as part of the Open Source Software course capstone project.
 
-The project report and documentation are original work by **Avyagata Medda** (Registration No: 24BOE10038).
+The project report and documentation are original work by **Manas Prajapati** (Registration No: 24BAS10061).
 
 ---
 
@@ -300,8 +300,8 @@ The project report and documentation are original work by **Avyagata Medda** (Re
 ## Contact
 
 For questions about this project:
-- **Name:** Avyagata Medda
-- **Registration Number:** 24BOE10038
+- **Name:** Manas Prajapati
+- **Registration Number:** 24BAS10061
 - **Course:** Open Source Software
 
 ---
