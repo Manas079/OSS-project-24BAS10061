@@ -175,10 +175,10 @@ The scripts use standard Linux utilities that are typically pre-installed:
 
 ```bash
 # Clone from GitHub
-git clone https://github.com/[username]/oss-audit-24BOE10040.git
+git clone https://github.com/[Manas079]/OSS-project-24BAS10061.git
 
 # Navigate to the repository
-cd OSS-project-24BOE10038
+cd OSS-project-24BAS10061
 ```
 
 ### Step 2: Make Scripts Executable
